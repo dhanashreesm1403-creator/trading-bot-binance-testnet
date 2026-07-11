@@ -1,0 +1,8 @@
+2026-07-11 08:48:25 | INFO     | trading_bot | Order request: symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=N/A
+2026-07-11 08:48:25 | DEBUG    | trading_bot | Request: POST http://127.0.0.1:8765/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1783759705151, 'recvWindow': 5000}
+2026-07-11 08:48:25 | DEBUG    | trading_bot | Response: HTTP 200 body={"orderId": 71234568, "symbol": "BTCUSDT", "status": "FILLED", "side": "BUY", "type": "MARKET", "executedQty": "0.01", "avgPrice": "0", "price": "0"}
+2026-07-11 08:48:25 | INFO     | trading_bot | Order response: orderId=71234568 status=FILLED executedQty=0.01 avgPrice=0
+2026-07-11 08:48:25 | INFO     | trading_bot | Order request: symbol=ETHUSDT side=SELL type=LIMIT quantity=0.5 price=3200.5
+2026-07-11 08:48:25 | DEBUG    | trading_bot | Request: POST http://127.0.0.1:8765/fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.5, 'price': 3200.5, 'timeInForce': 'GTC', 'timestamp': 1783759705343, 'recvWindow': 5000}
+2026-07-11 08:48:25 | DEBUG    | trading_bot | Response: HTTP 200 body={"orderId": 71234569, "symbol": "ETHUSDT", "status": "NEW", "side": "SELL", "type": "LIMIT", "executedQty": "0", "avgPrice": "0", "price": "3200.5"}
+2026-07-11 08:48:25 | INFO     | trading_bot | Order response: orderId=71234569 status=NEW executedQty=0 avgPrice=0
